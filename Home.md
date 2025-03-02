@@ -1,1 +1,1 @@
-Welcome to the REPOModdingGuide wiki!
+Welcome to the R.E.P.O. modding guide!
