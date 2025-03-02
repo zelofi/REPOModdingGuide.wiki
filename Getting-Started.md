@@ -84,5 +84,5 @@ Make sure to set Logging.Console to true in BepInEx/config/BepInEx.cfg:
 Enabled = true
 ```
 
-You should now see your message in the console! Congratulations!
+You should now see your message in the console! Congratulations!\
 ![image](https://github.com/user-attachments/assets/52dc26c8-55f8-4627-b84b-51cce80fd766)
